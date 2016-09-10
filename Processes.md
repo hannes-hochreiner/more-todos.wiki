@@ -1,5 +1,3 @@
-# Processes
-
 Short description of the main processes.
 
 ## Add a todo
