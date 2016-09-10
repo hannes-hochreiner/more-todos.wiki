@@ -4,4 +4,4 @@ A description of the main processes.
 
 The user creates a new todo item.
 
-![diagram](add_todo.svg)
+![diagram](https://raw.githubusercontent.com/wiki/hannes-hochreiner/more-todos/add_todo.svg)
